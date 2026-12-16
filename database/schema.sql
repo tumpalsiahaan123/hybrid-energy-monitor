@@ -18,6 +18,8 @@ CREATE TABLE sensor_data (
     tegangan_ac FLOAT DEFAULT 0,
     arus_ac FLOAT DEFAULT 0,
     daya_beban FLOAT DEFAULT 0,
+    daya_pln FLOAT DEFAULT 0,
+    daya_plts FLOAT DEFAULT 0,
     tegangan_baterai FLOAT DEFAULT 0,
     frekuensi FLOAT DEFAULT 0,
     power_factor FLOAT DEFAULT 0,

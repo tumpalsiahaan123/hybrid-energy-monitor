@@ -1,17 +1,23 @@
-
-# Dependencies
+# Node.js dependencies (re-create with: npm install)
 node_modules/
 
-# Environment dan kredensial
+# Environment / local configuration
 .env
 .env.*
-!.env.example
 
-# Log
+# ESP32 credentials (WiFi + server address)
+firmware/**/secrets.h
+
+# Logs
 *.log
 npm-debug.log*
 
-# File sistem dan editor
-.DS_Store
+# Arduino IDE build output
+build/
+
+# OS / editor files
 Thumbs.db
+desktop.ini
+.DS_Store
 .vscode/
+.idea/
